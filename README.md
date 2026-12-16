@@ -121,6 +121,14 @@
 - 狸猫视界接口：
 - `https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5`
 
+### 2.12 彩豆猫源
+- tg群组：
+- `https://t.me/caidoucat`
+- 彩豆猫源第三方项目：
+- `https://github.com/fiihxrt/cat`
+- 彩豆猫源第三方接口：
+- `https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5`
+
 ---
 
 ## 3. 弹幕接口
