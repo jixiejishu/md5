@@ -129,6 +129,13 @@
 - 彩豆猫源第三方接口：
 - `https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5`
 
+### 2.13 路也迢迢
+- 以L佬的猫源为底包，新增了一些站点，tg群群和群组是私密的
+- 路也迢迢第三方项目：
+- `https://github.com/Darklessing/catvod`
+- 彩豆猫源第三方接口：
+- `https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5`
+
 ---
 
 ## 3. 弹幕接口
@@ -181,6 +188,7 @@
 - 牛二（同牛二）：`https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/niuer/index.js.md5`
 - 神秘猫源：`https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/smdl/index.js.md5`
 - 雪乃猫源（很久不更新）：`https://gh-proxy.org/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/xuenai/index.config.js.md5`
+- 路也迢迢（基于Lmentor 猫源）：`https://gh-proxy.com/https://raw.githubusercontent.com/Darklessing/catvod/refs/heads/main/luyett/index.js.md5`
 
 ### 5.3 豆儿
 - UZ tg：[https://t.me/uzVideoApp](https://t.me/uzVideoApp)
