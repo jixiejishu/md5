@@ -234,7 +234,8 @@
 - tg 群组：[https://t.me/aya_app_tools](https://t.me/aya_app_tools)
 
 ### 6.3 路也迢迢
-- tg 频道：[https://t.me/mozhaogroup](https://t.me/mozhaogroup)
+- 油管 频道：[https://www.youtube.com/@luyett](https://www.youtube.com/@luyett)
+- tg 频道：[https://t.me/+wzQJ0lcidXI4N2Q1](https://t.me/+wzQJ0lcidXI4N2Q1)
 - tg 群组：[https://t.me/+ZdonqFdXZahjNDY1](https://t.me/+ZdonqFdXZahjNDY1)
 
 ---
