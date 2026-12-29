@@ -19,7 +19,7 @@
 
 ---
 
-## 1. 常用支持 md5 的软件
+## 1. 常用支持 md5 的软件。新的壳子特别多，只选取常见的几个稳定更新的版本介绍。
 
 ### 1.1 UZN
 - 多平台，支持 iOS，支持猫爪源（md5 源）
@@ -115,13 +115,7 @@
 - `https://github.com/wangdacui003/hmtv`
 - `https://gh-proxy.org/https://raw.githubusercontent.com/wangdacui003/hmtv/main/index.js.md5`
 
-### 2.11 狸猫视界
-- 狸猫视界：
-- `https://github.com/LeelandoAi/LeeCatPaw`
-- 狸猫视界接口：
-- `https://gh-proxy.org/https://raw.githubusercontent.com/LeelandoAi/LeeCatPaw/refs/heads/main/index.js.md5`
-
-### 2.12 彩豆猫源
+### 2.11 彩豆猫源
 - tg群组：
 - `https://t.me/caidoucat`
 - 彩豆猫源第三方项目：
@@ -129,7 +123,7 @@
 - 彩豆猫源第三方接口：
 - `https://gh-proxy.com/https://raw.githubusercontent.com/fiihxrt/cat/refs/heads/main/index.js.md5`
 
-### 2.13 路也迢迢
+### 2.12 路也迢迢
 - 以L佬的猫源为底包，新增了一些站点，tg群群和群组是私密的
 - 路也迢迢第三方项目：
 - `https://github.com/Darklessing/catvod`
